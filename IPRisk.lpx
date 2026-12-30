@@ -5,5 +5,5 @@
 #!homepage=https://github.com/a1564545424-beep/loon-node-tools
 
 [Script]
-generic script-path=https://raw.githubusercontent.com/a1564545424-beep/loon-node-tools/main/ip-risk.js?v=4,tag=IP风险查询,img-url=location.fill.viewfinder.system,timeout=30
-generic script-path=https://raw.githubusercontent.com/a1564545424-beep/loon-node-tools/main/node-speed.js?v=4,tag=节点网速测试,img-url=speedometer.system,timeout=120,argument=mb=5
+generic script-path=https://raw.githubusercontent.com/a1564545424-beep/loon-node-tools/main/ip-risk.js?v=5,tag=IP风险查询,img-url=location.fill.viewfinder.system,timeout=30
+generic script-path=https://raw.githubusercontent.com/a1564545424-beep/loon-node-tools/main/node-speed.js?v=5,tag=节点网速测试,img-url=speedometer.system,timeout=120,argument=mb=5
