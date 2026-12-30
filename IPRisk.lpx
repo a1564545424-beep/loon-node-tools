@@ -1,0 +1,9 @@
+#!name=IP 风险与网速测试
+#!desc=长按节点运行：查询节点出口 IP 风险（地理位置/ASN/欺诈指数），或测试节点下行/上行速率与延迟
+#!author=Muse
+#!icon=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/World_Map.png
+#!homepage=https://github.com/a1564545424-beep/loon-node-tools
+
+[Script]
+generic script-path=https://raw.githubusercontent.com/a1564545424-beep/loon-node-tools/main/ip-risk.js,tag=IP风险查询,img-url=location.fill.viewfinder.system,timeout=30
+generic script-path=https://raw.githubusercontent.com/a1564545424-beep/loon-node-tools/main/node-speed.js,tag=节点网速测试,img-url=speedometer.system,timeout=120,argument=mb=5
